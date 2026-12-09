@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tiger Support Navigator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+        <nav class="navbar" aria-label="main navigation">
+            <a href="#home" class="navbar-logo">
+                <img src="https://marvel-b1-cdn.bc0a.com/f00000000215549/www.fhsu.edu/university-marketing-strategic-communications/images/logo/fhsu-primary-left-logo-white-text.png" alt="Fort Hays State University" class="fhsu-logo">
+
+                <div class="navbar-text">
+                    <span class="navbar-title">Tiger Support Navigator</span>
+                    <span class="navbar-subtitle">Student Resource Finder</span>
+                </div>
+            </a>
+
+            <div class="navbar-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#resources" class="nav-link">Resources</a>
+                <a href="#bookmarks" class="nav-link">My Bookmarks</a>
+                <a href="#next-steps" class="nav-link">My Next Steps</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+
+            <span class="project-label">Class Project</span>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="home-section">
+            <div class="home-content">
+                <h1>Find the support you need here.</h1>
+                <h2>What to do next answered.</h2>
+                <p>Discover campus resources or services, and keep track your next steps to take in order to get the support you need at Fort Hays State University.</p>
+
+                <div class="home-button">
+                    <a href="#resources" class="btn-primary">Resources</a>
+                    <a href="#next-steps" class="btn-secondary">Next Steps</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="resources" class="resources-section">
+            <div class="resources-header">
+                <h2>Explore Campus Resources</h2>
+
+                <p>Find campus services and support to help you succeed academically, financially, and personally.</p>
+            </div>
+
+            <div class="resource-search">
+                <input type="text" id="resource-search" placeholder="Search campus resources..." />
+            </div>
+
+            <div class="resource-filters">
+                <button class="filter-button active" data-category="All">All</button>
+                <button class="filter-button" data-category="Academic & Career">Academic & Career</button>
+                <button class="filter-button" data-category="Basic Needs">Basic Needs</button>
+                <button class="filter-button" data-category="Transportation">Transportation</button>
+                <button class="filter-button" data-category="Financial Support">Financial Support</button>
+                <button class="filter-button" data-category="Technology">Technology</button>
+                <button class="filter-button" data-category="Wellness">Wellness</button>
+            </div>
+
+            <div id="resource-container"></div>
+            <button class="back-to-top">↑ Back to Top</button>
+        </section>
+
+        <section id="bookmarks" class="bookmarks-section">
+            <div class="bookmarks-header">
+                <h2>My Bookmarks</h2>
+                <p>Keep your favorite campus resources in one place.</p>
+            </div>
+            <div id="bookmark-container"></div>
+            <button class="back-to-top">↑ Back to Top</button>
+        </section>
+
+        <section id="next-steps" class="next-steps-section">
+            <div class="next-steps-header">
+                <h2>Next Steps</h2>
+                <p>Keep track of the things you need to do to reach your goals.</p>
+            </div>
+
+            <div class="task-input">
+                <input type="text" id="task-input" placeholder="Enter a task..." />
+                <input type="date" id="task-date" />
+                <button id="add-task-button">Add Task</button>
+            </div>
+
+            <h3>Upcoming Tasks</h3>
+            <div id="task-container"></div>
+
+            <h3>Completed Tasks</h3>
+            <div id="completed-task-container"></div>
+            <button class="back-to-top">↑ Back to Top</button>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="about-content">
+                <h2>About Tiger Support Navigator</h2>
+
+                <p>Tiger Support Navigator is designed to help Fort Hays State University students find the resources and support they need to succeed.</p>
+
+                <p>From academic assistance and financial support to wellness services and technology, this tool brings important campus resources together in one convenient place.</p>
+
+                <p>Students can also bookmark helpful resources and create a personal task list to stay organized and keep track of
+            important deadlines.</p>
+            </div>
+            <button class="back-to-top">↑ Back to Top</button>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Tiger Support Navigator</p>
+
+        <p>Helping FHSU students find the resources they need to succeed.</p>
+
+        <p class="footer-copy">&copy; 2026 Tiger Support Navigator</p>
+
+        <p class="footer-disclaimer">Disclaimer: Tiger Support Navigator is an independent student project and is not an official website or resource of Fort Hays State University. Links and University resources are used for informational purposes.</p>
+    </footer>
+  </body>
+</html>
